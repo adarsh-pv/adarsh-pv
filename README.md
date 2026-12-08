@@ -3,8 +3,6 @@
 
 - 🔭 I’m currently working as a **Full Stack Developer**
 
-- 💬 Ask me about **MEARN stack**
-
 - 📫 How to reach me **adarshharindran112@gmail.com, 7025651710**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/adarsh-pv/](https://www.linkedin.com/in/adarsh-pv-070696215/)
